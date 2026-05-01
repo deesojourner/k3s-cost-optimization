@@ -1,5 +1,5 @@
 NAME        CPU(cores)   CPU(%)   MEMORY(bytes)   MEMORY(%)   
-sojourner   1364m        34%      4528Mi          28%         
+sojourner   1333m        33%      4555Mi          28%         
 NAMESPACE     NAME                                      CPU(cores)   MEMORY(bytes)   
 dev           redis-75fc6d8fbb-dpvp9                    2m           5Mi             
 dev           web-app-59fbb8c65f-54sbd                  0m           4Mi             
