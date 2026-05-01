@@ -7,23 +7,23 @@ A hands-on project accompanying the article:
 
 k3s-cost-optimization/
 ├── baseline/
-│   ├── metrics-snapshot.txt        # kubectl top output before optimization
+│   ├── metrics-snapshot.txt        # kubectl top output before
 │   ├── all-resources.txt           # full resource audit dump
 │   └── pvc-list.txt                # storage state before
 ├── manifests/
-│   ├── web-app.yaml                # over-provisioned deployment (before)
-│   ├── redis.yaml                  # over-provisioned deployment (before)
+│   ├── web-app.yaml                # over-provisioned deployment
+│   ├── redis.yaml                  # over-provisioned deployment
 │   ├── limitrange-dev.yaml         # LimitRange for dev namespace
 │   ├── resourcequota-dev.yaml      # ResourceQuota for dev namespace
 │   └── rightsized-deployments/
-│       ├── web-app-rightsized.yaml # corrected web-app manifest
-│       └── redis-rightsized.yaml   # corrected redis manifest
+│       ├── web-app-rightsized.yaml
+│       └── redis-rightsized.yaml
 ├── scripts/
-│   ├── audit.sh                    # captures full cluster state snapshot
+│   ├── audit.sh                    # reusable cluster snapshot script
 │   └── cleanup.sh                  # removes orphaned resources
 ├── after/
-│   ├── metrics-snapshot.txt        # kubectl top output after optimization
-│   └── summary.md                  # full before/after findings
+│   ├── metrics-snapshot.txt        # kubectl top output after
+│   └── summary.md                  # documented findings
 └── README.md
 
 
@@ -32,7 +32,6 @@ k3s-cost-optimization/
 - Ubuntu 22.04+ machine
 - k3s installed (`curl -sfL https://get.k3s.io | sh -`)
 - kubectl configured (`~/.kube/config`)
-
 
 ## Quick Start
 
@@ -43,7 +42,6 @@ git clone https://github.com/deesojourner/k3s-cost-optimization
 cd k3s-cost-optimization
 ./scripts/audit.sh baseline
 ```
-
 
 ## Key Results
 
