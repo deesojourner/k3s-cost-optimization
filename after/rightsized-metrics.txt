@@ -1,0 +1,5 @@
+NAME                       CPU(cores)   MEMORY(bytes)   
+redis-75fc6d8fbb-dpvp9     2m           4Mi             
+web-app-59fbb8c65f-54sbd   0m           4Mi             
+NAME        CPU(cores)   CPU(%)   MEMORY(bytes)   MEMORY(%)   
+sojourner   1615m        40%      4622Mi          29%         
