@@ -1,0 +1,8 @@
+NAME        CPU(cores)   CPU(%)   MEMORY(bytes)   MEMORY(%)   
+sojourner   1364m        34%      4528Mi          28%         
+NAMESPACE     NAME                                      CPU(cores)   MEMORY(bytes)   
+dev           redis-75fc6d8fbb-dpvp9                    2m           5Mi             
+dev           web-app-59fbb8c65f-54sbd                  0m           4Mi             
+kube-system   coredns-c4dbffb5f-8mtdx                   2m           13Mi            
+kube-system   local-path-provisioner-5c4dc5d66d-t69hc   1m           7Mi             
+kube-system   metrics-server-786d997795-bjd87           4m           21Mi            
