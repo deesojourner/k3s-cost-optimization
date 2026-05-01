@@ -1,0 +1,33 @@
+NAMESPACE     NAME                                          READY   STATUS      RESTARTS   AGE
+kube-system   pod/coredns-c4dbffb5f-8mtdx                   1/1     Running     0          16m
+kube-system   pod/helm-install-traefik-crd-r54rs            0/1     Completed   0          16m
+kube-system   pod/helm-install-traefik-vzdzg                0/1     Completed   2          16m
+kube-system   pod/local-path-provisioner-5c4dc5d66d-t69hc   1/1     Running     0          16m
+kube-system   pod/metrics-server-786d997795-bjd87           1/1     Running     0          16m
+kube-system   pod/svclb-traefik-0b69281c-v9ln9              2/2     Running     0          15m
+kube-system   pod/traefik-9bcdbbd9-gsjtz                    1/1     Running     0          15m
+
+NAMESPACE     NAME                     TYPE           CLUSTER-IP      EXTERNAL-IP     PORT(S)                      AGE
+default       service/kubernetes       ClusterIP      10.43.0.1       <none>          443/TCP                      16m
+kube-system   service/kube-dns         ClusterIP      10.43.0.10      <none>          53/UDP,53/TCP,9153/TCP       16m
+kube-system   service/metrics-server   ClusterIP      10.43.41.220    <none>          443/TCP                      16m
+kube-system   service/traefik          LoadBalancer   10.43.203.170   192.168.100.6   80:31104/TCP,443:32553/TCP   15m
+
+NAMESPACE     NAME                                    DESIRED   CURRENT   READY   UP-TO-DATE   AVAILABLE   NODE SELECTOR   AGE
+kube-system   daemonset.apps/svclb-traefik-0b69281c   1         1         1       1            1           <none>          15m
+
+NAMESPACE     NAME                                     READY   UP-TO-DATE   AVAILABLE   AGE
+kube-system   deployment.apps/coredns                  1/1     1            1           16m
+kube-system   deployment.apps/local-path-provisioner   1/1     1            1           16m
+kube-system   deployment.apps/metrics-server           1/1     1            1           16m
+kube-system   deployment.apps/traefik                  1/1     1            1           15m
+
+NAMESPACE     NAME                                                DESIRED   CURRENT   READY   AGE
+kube-system   replicaset.apps/coredns-c4dbffb5f                   1         1         1       16m
+kube-system   replicaset.apps/local-path-provisioner-5c4dc5d66d   1         1         1       16m
+kube-system   replicaset.apps/metrics-server-786d997795           1         1         1       16m
+kube-system   replicaset.apps/traefik-9bcdbbd9                    1         1         1       15m
+
+NAMESPACE     NAME                                 STATUS     COMPLETIONS   DURATION   AGE
+kube-system   job.batch/helm-install-traefik       Complete   1/1           51s        16m
+kube-system   job.batch/helm-install-traefik-crd   Complete   1/1           35s        16m
